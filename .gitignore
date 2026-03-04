@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# PGlite local data
+pgdata/
+.pgdata/
+
+# File uploads (local dev)
+uploads/
+
+# Build artifacts
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# IDE
+.vscode/
+.idea/

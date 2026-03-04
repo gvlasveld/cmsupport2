@@ -1,0 +1,24 @@
+{
+  "name": "cmsupport2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-tenant contract management system",
+  "scripts": {
+    "build": "pnpm --filter @cmsupport2/shared build && pnpm --filter @cmsupport2/backend build && pnpm --filter @cmsupport2/frontend build",
+    "dev": "pnpm --filter @cmsupport2/backend dev & pnpm --filter @cmsupport2/frontend dev",
+    "dev:backend": "pnpm --filter @cmsupport2/backend dev",
+    "dev:frontend": "pnpm --filter @cmsupport2/frontend dev",
+    "test": "pnpm -r test",
+    "test:backend": "pnpm --filter @cmsupport2/backend test",
+    "test:frontend": "pnpm --filter @cmsupport2/frontend test",
+    "test:coverage": "pnpm -r test:coverage",
+    "lint": "pnpm -r lint",
+    "format": "prettier --write \"packages/*/src/**/*.{ts,tsx}\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["bcrypt", "esbuild"]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch origin)",
+      "Bash(git ls-tree -r HEAD)",
+      "Bash(git ls-tree -r origin/main)",
+      "Bash(git show-ref)",
+      "Bash(git fetch -v)",
+      "Bash(git count-objects -v)",
+      "WebFetch(domain:orm.drizzle.team)",
+      "WebFetch(domain:lucia-auth.com)",
+      "WebFetch(domain:lucia-next.pages.dev)",
+      "Bash(node -e \"const fs = require\\(''fs''\\); const data = JSON.parse\\(fs.readFileSync\\(''C:\\\\\\\\Users\\\\\\\\gvlas\\\\\\\\.claude\\\\\\\\projects\\\\\\\\C--Users-gvlas-Projects-cmsupport2--claude-worktrees-busy-mahavira\\\\\\\\3af81339-a0b5-4606-ad6b-4e9dd7ef4ce9\\\\\\\\tool-results\\\\\\\\toolu_01UJQUL3ZnWPTs43qto3dh2v.json'', ''utf8''\\)\\); fs.writeFileSync\\(''/tmp/plan-output.md'', data[0].text\\);\")",
+      "Bash(python3 -c \":*)",
+      "Bash(where node)",
+      "Bash(where npx)",
+      "Bash(echo $PATH)",
+      "Bash(cmd.exe /c \"where node\")",
+      "Bash(pnpm --version)",
+      "Bash(npm --version)",
+      "Bash(cmd.exe /c \"where pnpm\")",
+      "Bash(cmd.exe /c \"node --version && npm --version && pnpm --version\")",
+      "Bash(export PATH=\"/c/Program Files/nodejs:/c/Users/gvlas/AppData/Roaming/npm:/c/Users/gvlas/AppData/Local/pnpm:$PATH\")",
+      "Bash(node --version)",
+      "Bash(pnpm install)",
+      "Bash(pnpm approve-builds bcrypt esbuild)",
+      "Bash(pnpm --filter @cmsupport2/shared build)",
+      "Bash(pnpm --filter @cmsupport2/backend build)",
+      "Bash(pnpm --filter @cmsupport2/frontend build)",
+      "Bash(pnpm db:generate)",
+      "Bash(pnpm db:seed)",
+      "Bash(git commit:*)",
+      "Bash(git add .claude/settings.local.json)"
+    ]
+  }
+}
