@@ -5,6 +5,7 @@ import {
   users,
   roles,
   rolePermissions,
+  userPermissions,
   permissions,
   contractTypes,
 } from '../db/schema/index.js';
@@ -157,9 +158,9 @@ export async function login(email: string, password: string) {
 
   const userPermsResult = await db
     .select({ code: permissions.code })
-    .from((await import('../db/schema/index.js')).userPermissions)
-    .innerJoin(permissions, eq((await import('../db/schema/index.js')).userPermissions.permissionId, permissions.id))
-    .where(eq((await import('../db/schema/index.js')).userPermissions.userId, user.id));
+    .from(userPermissions)
+    .innerJoin(permissions, eq(userPermissions.permissionId, permissions.id))
+    .where(eq(userPermissions.userId, user.id));
 
   const allPerms = new Set([
     ...rolePerms.map((p) => p.code),

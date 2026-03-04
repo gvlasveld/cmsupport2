@@ -43,13 +43,13 @@ class DrizzleSessionStore extends session.Store {
           id: sid,
           userId: userId ?? '00000000-0000-0000-0000-000000000000',
           organizationId: organizationId ?? '00000000-0000-0000-0000-000000000000',
-          data: sessionData as Record<string, unknown>,
+          data: sessionData as unknown as Record<string, unknown>,
           expiresAt,
         })
         .onConflictDoUpdate({
           target: sessions.id,
           set: {
-            data: sessionData as Record<string, unknown>,
+            data: sessionData as unknown as Record<string, unknown>,
             expiresAt,
           },
         });
